@@ -1,0 +1,122 @@
+row_id,name,column,old,new,reason
+57,Vivo V23 5G (12GB RAM + 256GB),front_camera_mp,,50.0,recovered from row text
+83,Google Pixel 6A,processor_brand,Other/Unknown,Google Tensor,agreed label correction
+85,Apple iPhone 12,display_size_in,,6.1,recovered from row text
+85,Apple iPhone 12,display_ppi_approx,,457.2543463119592,recovered from row text
+85,Apple iPhone 12,rear_camera_mp,,12.0,recovered from row text
+85,Apple iPhone 12,front_camera_mp,,12.0,recovered from row text
+95,Vivo V23 5G,front_camera_mp,,50.0,recovered from row text
+98,Motorola Moto E40,processor_brand,Other/Unknown,Unisoc,agreed label correction
+103,Realme C35 (6GB RAM + 128GB),processor_brand,Other/Unknown,Unisoc,agreed label correction
+114,Realme C30,processor_brand,Other/Unknown,Unisoc,agreed label correction
+117,Apple iPhone 12 Mini,display_size_in,,5.4,recovered from row text
+117,Apple iPhone 12 Mini,display_ppi_approx,,477.26070210921176,recovered from row text
+117,Apple iPhone 12 Mini,rear_camera_mp,,12.0,recovered from row text
+117,Apple iPhone 12 Mini,front_camera_mp,,12.0,recovered from row text
+127,Realme C35,processor_brand,Other/Unknown,Unisoc,agreed label correction
+145,Vivo V23 Pro 5G,front_camera_mp,,50.0,recovered from row text
+150,Google Pixel 7 Pro 5G,processor_brand,Other/Unknown,Google Tensor,agreed label correction
+174,Google Pixel 7 5G,processor_brand,Other/Unknown,Google Tensor,agreed label correction
+187,Google Pixel 6 Pro,processor_brand,Other/Unknown,Google Tensor,agreed label correction
+195,Realme C31 (4GB RAM + 64GB),processor_brand,Other/Unknown,Unisoc,agreed label correction
+207,Apple iPhone 14 Pro Max (1TB),storage_gb,,1024.0,recovered from row text
+219,Apple iPhone 12 (128GB),display_size_in,,6.1,recovered from row text
+219,Apple iPhone 12 (128GB),display_ppi_approx,,457.2543463119592,recovered from row text
+219,Apple iPhone 12 (128GB),rear_camera_mp,,12.0,recovered from row text
+219,Apple iPhone 12 (128GB),front_camera_mp,,12.0,recovered from row text
+220,Realme C30 (3GB RAM + 32GB),processor_brand,Other/Unknown,Unisoc,agreed label correction
+224,Realme C11 2021 (4GB RAM + 64GB),processor_brand,Other/Unknown,Unisoc,agreed label correction
+244,Apple iPhone 12 Mini (128GB),display_size_in,,5.4,recovered from row text
+244,Apple iPhone 12 Mini (128GB),display_ppi_approx,,477.26070210921176,recovered from row text
+244,Apple iPhone 12 Mini (128GB),rear_camera_mp,,12.0,recovered from row text
+244,Apple iPhone 12 Mini (128GB),front_camera_mp,,12.0,recovered from row text
+250,Google Pixel 6,processor_brand,Other/Unknown,Google Tensor,agreed label correction
+251,Samsung Galaxy S10 Plus,front_camera_mp,,10.0,recovered from row text
+258,Google Pixel 4,front_camera_mp,,8.0,recovered from row text
+266,Apple iPhone SE 3 2022,display_size_in,,4.7,recovered from row text
+266,Apple iPhone SE 3 2022,display_ppi_approx,,325.6122832234166,recovered from row text
+266,Apple iPhone SE 3 2022,rear_camera_mp,,12.0,recovered from row text
+266,Apple iPhone SE 3 2022,front_camera_mp,,7.0,recovered from row text
+299,Infinix Hot 12 Play,processor_brand,Other/Unknown,Unisoc,agreed label correction
+312,Realme X50 Pro 5G (12GB RAM + 256GB),front_camera_mp,,32.0,recovered from row text
+315,Realme C35 (4GB RAM + 128GB),processor_brand,Other/Unknown,Unisoc,agreed label correction
+317,Vivo V23 Pro 5G (12GB RAM + 256GB),front_camera_mp,,50.0,recovered from row text
+319,Tecno Phantom X,front_camera_mp,,48.0,recovered from row text
+343,Realme C31,processor_brand,Other/Unknown,Unisoc,agreed label correction
+360,Apple iPhone 12 Pro (512GB),display_size_in,,6.1,recovered from row text
+360,Apple iPhone 12 Pro (512GB),display_ppi_approx,,457.2543463119592,recovered from row text
+360,Apple iPhone 12 Pro (512GB),rear_camera_mp,,12.0,recovered from row text
+360,Apple iPhone 12 Pro (512GB),front_camera_mp,,12.0,recovered from row text
+367,Micromax IN 2C,processor_brand,Other/Unknown,Unisoc,agreed label correction
+371,Infinix Hot 12 Pro (8GB RAM+ 128GB),processor_brand,Other/Unknown,Unisoc,agreed label correction
+391,Google Pixel 6 Pro (12GB RAM + 256GB),processor_brand,Other/Unknown,Google Tensor,agreed label correction
+421,Vivo V20 Pro,front_camera_mp,,44.0,recovered from row text
+459,Infinix Hot 12 Pro,processor_brand,Other/Unknown,Unisoc,agreed label correction
+479,Realme C25Y (4GB RAM + 64GB),processor_brand,Other/Unknown,Unisoc,agreed label correction
+486,OPPO F17 Pro,front_camera_mp,,16.0,recovered from row text
+491,Tecno Pova Neo 5G,has_5g,0,1,name and chipset say 5G
+499,Apple iPhone 13 Pro Max (1TB),storage_gb,,1024.0,recovered from row text
+506,Apple iPhone 12 (256GB),display_size_in,,6.1,recovered from row text
+506,Apple iPhone 12 (256GB),display_ppi_approx,,457.2543463119592,recovered from row text
+506,Apple iPhone 12 (256GB),rear_camera_mp,,12.0,recovered from row text
+506,Apple iPhone 12 (256GB),front_camera_mp,,12.0,recovered from row text
+508,Vivo V19 (8GB RAM + 256GB),front_camera_mp,,32.0,recovered from row text
+527,Samsung Galaxy Z Fold 4 (12GB RAM + 1TB),storage_gb,,1024.0,recovered from row text
+529,Realme Narzo 50i Prime,processor_brand,Other/Unknown,Unisoc,agreed label correction
+533,Apple iPhone SE 3 2022 (128GB),display_size_in,,4.7,recovered from row text
+533,Apple iPhone SE 3 2022 (128GB),display_ppi_approx,,325.6122832234166,recovered from row text
+533,Apple iPhone SE 3 2022 (128GB),rear_camera_mp,,12.0,recovered from row text
+533,Apple iPhone SE 3 2022 (128GB),front_camera_mp,,7.0,recovered from row text
+546,Apple iPhone 12 Mini (256GB),display_size_in,,5.4,recovered from row text
+546,Apple iPhone 12 Mini (256GB),display_ppi_approx,,477.26070210921176,recovered from row text
+546,Apple iPhone 12 Mini (256GB),rear_camera_mp,,12.0,recovered from row text
+546,Apple iPhone 12 Mini (256GB),front_camera_mp,,12.0,recovered from row text
+551,Realme 6 Pro,front_camera_mp,,16.0,recovered from row text
+559,Apple iPhone 14 Pro (1TB),storage_gb,,1024.0,recovered from row text
+566,Realme C25Y,processor_brand,Other/Unknown,Unisoc,agreed label correction
+579,Realme C11 2021,processor_brand,Other/Unknown,Unisoc,agreed label correction
+586,Apple iPhone 12 Pro (256GB),display_size_in,,6.1,recovered from row text
+586,Apple iPhone 12 Pro (256GB),display_ppi_approx,,457.2543463119592,recovered from row text
+586,Apple iPhone 12 Pro (256GB),rear_camera_mp,,12.0,recovered from row text
+586,Apple iPhone 12 Pro (256GB),front_camera_mp,,12.0,recovered from row text
+594,Realme X50 Pro 5G (8GB RAM + 128GB),front_camera_mp,,32.0,recovered from row text
+595,Poco X2,front_camera_mp,,20.0,recovered from row text
+604,Realme Narzo 50i Prime (4GB RAM + 64GB),processor_brand,Other/Unknown,Unisoc,agreed label correction
+613,Realme Narzo 50A Prime,processor_brand,Other/Unknown,Unisoc,agreed label correction
+627,itel Vision 1 (3GB RAM + 32GB),processor_brand,Apple,Unisoc,agreed label correction
+631,Vivo V19,front_camera_mp,,32.0,recovered from row text
+636,Google Pixel 3 XL (128GB),front_camera_mp,,8.0,recovered from row text
+651,Realme Narzo 50A Prime (4GB RAM + 128GB),processor_brand,Other/Unknown,Unisoc,agreed label correction
+653,Apple iPhone SE 3 2022 (256GB),display_size_in,,4.7,recovered from row text
+653,Apple iPhone SE 3 2022 (256GB),display_ppi_approx,,325.6122832234166,recovered from row text
+653,Apple iPhone SE 3 2022 (256GB),rear_camera_mp,,12.0,recovered from row text
+653,Apple iPhone SE 3 2022 (256GB),front_camera_mp,,7.0,recovered from row text
+654,itel A27,processor_brand,Other/Unknown,Unisoc,agreed label correction
+659,Apple iPhone 13 Pro (1TB),storage_gb,,1024.0,recovered from row text
+707,Infinix Hot 11 2022,processor_brand,Other/Unknown,Unisoc,agreed label correction
+729,Infinix Zero 8i,front_camera_mp,,16.0,recovered from row text
+733,Realme X3 SuperZoom Edition (12GB RAM + 256GB),front_camera_mp,,32.0,recovered from row text
+783,Lava Z21,ram_gb,,2.0,recovered from row text
+783,Lava Z21,storage_gb,,32.0,recovered from row text
+783,Lava Z21,battery_mah,,3100.0,recovered from row text
+783,Lava Z21,display_size_in,,5.0,recovered from row text
+783,Lava Z21,display_ppi_approx,,195.93019164998537,recovered from row text
+783,Lava Z21,rear_camera_mp,,5.0,recovered from row text
+783,Lava Z21,front_camera_mp,,2.0,recovered from row text
+833,Oppo Reno 3 Pro (8GB RAM + 256GB),front_camera_mp,,44.0,recovered from row text
+834,Poco X2 (6GB RAM + 128GB),front_camera_mp,,20.0,recovered from row text
+835,Realme 6i,ram_gb,,4.0,recovered from row text
+835,Realme 6i,storage_gb,,64.0,recovered from row text
+835,Realme 6i,processor_clock_ghz,,2.05,recovered from row text
+835,Realme 6i,battery_mah,,4300.0,recovered from row text
+835,Realme 6i,display_size_in,,6.5,recovered from row text
+835,Realme 6i,display_ppi_approx,,404.89314829774725,recovered from row text
+835,Realme 6i,processor_brand,Other/Unknown,MediaTek Helio,agreed label correction
+835,Realme 6i,fast_charging_mentioned,0,1,row text mentions fast charging
+924,Coolpad Cool 3 (3GB RAM + 32GB),processor_brand,Other/Unknown,Unisoc,agreed label correction
+929,Apple iPhone 12 Pro Max (512GB),display_size_in,,6.7,recovered from row text
+929,Apple iPhone 12 Pro Max (512GB),display_ppi_approx,,456.7734819486999,recovered from row text
+929,Apple iPhone 12 Pro Max (512GB),rear_camera_mp,,12.0,recovered from row text
+929,Apple iPhone 12 Pro Max (512GB),front_camera_mp,,12.0,recovered from row text
+943,Realme X3 SuperZoom Edition,front_camera_mp,,32.0,recovered from row text
+977,Huawei Honor 9 Lite (3GB RAM + 32GB),front_camera_mp,,13.0,recovered from row text

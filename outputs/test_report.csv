@@ -1,0 +1,4 @@
+model,chosen_beforehand,config,alpha,mae,rmse,r2,negative_predictions
+median,False,brand_log_rare10_plus-refresh_rate_hz,,18003.011976047903,36162.3937271559,-0.18528878984585972,0
+linear,True,brand_log_rare10_plus-refresh_rate_hz,,7078.389655356818,16960.57040479328,0.7392701563062669,0
+ridge,False,brand_log_rare10_plus-refresh_rate_hz,0.31622776601683794,7054.8598659813015,16899.694361186775,0.7411384562700969,0
